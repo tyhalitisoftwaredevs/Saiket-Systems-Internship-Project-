@@ -1,0 +1,159 @@
+/* E-commerce Landing Page Styles */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+}
+
+body {
+    padding-top: 76px;
+    transition: all 0.3s ease;
+    background-color: #f8f9fa;
+}
+
+/* Dark Theme */
+body.dark-theme {
+    background-color: var(--dark-color);
+    color: white;
+}
+
+body.dark-theme .bg-light {
+    background-color: #495057 !important;
+}
+
+body.dark-theme .card {
+    background-color: #495057;
+    color: white;
+}
+
+body.dark-theme .navbar {
+    background-color: var(--dark-color) !important;
+}
+
+body.dark-theme .navbar .navbar-brand,
+body.dark-theme .navbar .nav-link {
+    color: white !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-image {
+    animation: float 3s ease-in-out infinite;
+    text-align: center;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+/* Product Images */
+.product-image {
+    transition: all 0.3s ease;
+    border-radius: 0.375rem 0.375rem 0 0;
+}
+
+.product-image:hover {
+    transform: scale(1.05);
+}
+
+.bg-gradient-success {
+    background: linear-gradient(45deg, #28a745, #20c997) !important;
+}
+
+.bg-gradient-danger {
+    background: linear-gradient(45deg, #dc3545, #fd7e14) !important;
+}
+
+.bg-gradient-warning {
+    background: linear-gradient(45deg, #ffc107, #fd7e14) !important;
+}
+
+/* Product Cards */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15) !important;
+}
+
+/* Cart Animation */
+.add-to-cart {
+    transition: all 0.3s ease;
+}
+
+.add-to-cart:active {
+    transform: scale(0.95);
+}
+
+/* Newsletter Form */
+#newsletterForm .form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-section .lead {
+        font-size: 1.1rem;
+    }
+    
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+    
+    .product-card {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Cart Badge Animation */
+#cartCount {
+    transition: all 0.3s ease;
+}
+
+.cart-updated #cartCount {
+    animation: bounce 0.5s ease;
+}
+
+@keyframes bounce {
+    0%, 20%, 60%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    80% {
+        transform: translateY(-5px);
+    }
+}
